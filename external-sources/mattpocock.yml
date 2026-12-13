@@ -7,14 +7,14 @@ skills:
   - local_name: writing-for-agents
     upstream_repo: mattpocock/skills
     upstream_path: skills/productivity/writing-for-agents
-    pinned_ref: 4ae2317ddb22b046e26455e4f9c9b3aaaf62212d
+    pinned_ref: b2fb44151ea2afdfc7a15b5928eff495285e2dc4
     update_policy: latest
     status: active
     owner: amar
   - local_name: pr
     upstream_repo: mattpocock/skills
     upstream_path: skills/engineering/pr
-    pinned_ref: 5863806dd4e15c63174bee4e7515a4256792ecfa
+    pinned_ref: b2fb44151ea2afdfc7a15b5928eff495285e2dc4
     update_policy: latest
     status: active
     owner: amar

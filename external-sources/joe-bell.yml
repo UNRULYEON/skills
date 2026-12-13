@@ -7,7 +7,7 @@ skills:
   - local_name: apple-web-app
     upstream_repo: joe-bell/skills
     upstream_path: skills/apple-web-app
-    pinned_ref: 6e79fd26ab3849f214b9a9ba2ac7cd6b6223e98a
+    pinned_ref: 4d380faea13dc4cf1b36e10da15903d538fd06a5
     update_policy: latest
     status: active
     owner: amar
