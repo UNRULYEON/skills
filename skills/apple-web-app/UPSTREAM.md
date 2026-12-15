@@ -3,7 +3,7 @@ provider: joe-bell
 local_name: apple-web-app
 upstream_repo: joe-bell/skills
 upstream_path: skills/apple-web-app
-pinned_ref: 4d380faea13dc4cf1b36e10da15903d538fd06a5
+pinned_ref: 1b413ab2235e75b1380ddcabecbec8282c7b432f
 update_policy: latest
 status: active
 owner: amar
@@ -17,5 +17,5 @@ and re-run `bun scripts/external-skills.ts sync apple-web-app --write`.
 
 - Source repo: [joe-bell/skills](https://github.com/joe-bell/skills)
 - Source path: `skills/apple-web-app`
-- Pinned commit: [`4d380faea13dc4cf1b36e10da15903d538fd06a5`](https://github.com/joe-bell/skills/commit/4d380faea13dc4cf1b36e10da15903d538fd06a5)
+- Pinned commit: [`1b413ab2235e75b1380ddcabecbec8282c7b432f`](https://github.com/joe-bell/skills/commit/1b413ab2235e75b1380ddcabecbec8282c7b432f)
 - Update policy: latest
