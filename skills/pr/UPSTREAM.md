@@ -3,7 +3,7 @@ provider: mattpocock
 local_name: pr
 upstream_repo: mattpocock/skills
 upstream_path: skills/engineering/pr
-pinned_ref: b2fb44151ea2afdfc7a15b5928eff495285e2dc4
+pinned_ref: 6634aff3416b6cd9cc6ac825ab68349096ff35eb
 update_policy: latest
 status: active
 owner: amar
@@ -17,5 +17,5 @@ and re-run `bun scripts/external-skills.ts sync pr --write`.
 
 - Source repo: [mattpocock/skills](https://github.com/mattpocock/skills)
 - Source path: `skills/engineering/pr`
-- Pinned commit: [`b2fb44151ea2afdfc7a15b5928eff495285e2dc4`](https://github.com/mattpocock/skills/commit/b2fb44151ea2afdfc7a15b5928eff495285e2dc4)
+- Pinned commit: [`6634aff3416b6cd9cc6ac825ab68349096ff35eb`](https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb)
 - Update policy: latest
